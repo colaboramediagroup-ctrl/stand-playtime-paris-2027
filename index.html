@@ -74,7 +74,7 @@
 </div>
 <button id="plegar">☰ Menú</button>
 <div id="visor"><img alt=""><div class="pie"><button id="vPrev">‹ Anterior</button><b id="vTit"></b><button id="vNext">Siguiente ›</button><button id="vCerrar">Cerrar ✕</button></div></div>
-<script>if (window.matchMedia('(max-width: 760px), (max-height: 520px)').matches) document.body.classList.add('plegado');</script>
+<script>if (window.self !== window.top || window.matchMedia('(max-width: 760px), (max-height: 520px)').matches) document.body.classList.add('plegado');</script>
 <script type="module">
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
