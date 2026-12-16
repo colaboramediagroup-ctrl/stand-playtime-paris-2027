@@ -80,11 +80,11 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
-const VER = '1412b';
+const VER = '1612a';
 const $ = s => document.querySelector(s);
 const esMovil = () => matchMedia('(max-width: 760px)').matches;
 
-const RENDERS = [['01_Frontal', 'Frontal'], ['02_Perspectiva_izquierda', 'Desde el lado abierto'], ['03_Perspectiva_derecha', 'Desde la pared lateral'], ['04_Mostrador', 'Mostrador'], ['05_Planta', 'Planta'], ['06_Alzado', 'Alzado'], ['07_Plano', 'Plano acotado']];
+const RENDERS = [['01_Frontal', 'Frontal'], ['02_Perspectiva_izquierda', 'Desde el lado abierto'], ['03_Perspectiva_derecha', 'Desde la pared lateral'], ['04_Mostrador', 'Mostrador'], ['05_Planta', 'Planta'], ['06_Alzado', 'Alzado'], ['07_Plano', 'Plano acotado'], ['08_Bastidor_madera', 'Estructura de madera por detrás']];
 let rAct = 0;
 function verRender(i) {
   rAct = (i + RENDERS.length) % RENDERS.length;
